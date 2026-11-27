@@ -1,0 +1,149 @@
+/* Cores do tema Playlist: noite escura com verde e roxo de equalizador */
+:root {
+    --fundo: #0f1020;
+    --painel: #1c1d3a;
+    --verde: #1ed760;
+    --roxo: #9b5cff;
+    --amarelo: #ffd54a;
+    --texto: #f1f1ff;
+    --cinza: #a9a9c9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+/* Topo */
+.topo {
+    background: var(--painel);
+    border-bottom: 4px solid var(--verde);
+    padding: 16px 24px;
+}
+.topo h1 { margin: 0; color: var(--verde); }
+
+/* Menu (componente _menu.html) */
+.menu {
+    background: var(--verde);
+    padding: 10px 24px;
+    display: flex;
+    gap: 20px;
+}
+.menu a {
+    color: var(--fundo);
+    font-weight: bold;
+    text-decoration: none;
+}
+.menu a:hover { text-decoration: underline; }
+
+/* Conteúdo */
+.conteudo {
+    max-width: 900px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+.conteudo a { color: var(--verde); }
+
+/* Contador da sessão */
+.entradas {
+    background: var(--painel);
+    border: 2px solid var(--verde);
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 999px;
+}
+
+/* Grade de cartões */
+.grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+/* Cartão da música (componente _card.html) */
+.card {
+    background: var(--painel);
+    border: 2px solid var(--roxo);
+    border-radius: 16px;
+    padding: 16px;
+}
+.card h3 { margin-top: 0; margin-bottom: 4px; }
+.card h3 a {
+    color: var(--amarelo);
+    text-decoration: none;
+}
+.card h3 a:hover { text-decoration: underline; }
+
+.artista { color: var(--cinza); margin-top: 0; font-style: italic; }
+
+.selo {
+    background: var(--roxo);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+}
+
+/* Página de detalhe */
+.detalhe {
+    background: var(--painel);
+    border: 2px solid var(--verde);
+    border-radius: 16px;
+    padding: 24px;
+    margin-top: 16px;
+}
+.sobre { line-height: 1.5; }
+
+/* Botões */
+.botao {
+    background: var(--roxo);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.botao:hover { filter: brightness(1.15); }
+
+/* Tocador (evento JavaScript) */
+.player {
+    margin-top: 24px;
+    padding: 16px;
+    border: 2px dashed var(--amarelo);
+    border-radius: 16px;
+    text-align: center;
+}
+.play {
+    background: var(--verde);
+    width: 72px;
+    height: 72px;
+    font-size: 2rem;
+    padding: 0;
+}
+.play:active { transform: scale(0.95); }
+
+/* Formulário */
+.formulario {
+    background: var(--painel);
+    border: 2px solid var(--verde);
+    padding: 24px;
+    border-radius: 16px;
+    max-width: 480px;
+}
+.campo { margin-bottom: 16px; }
+.campo label { display: block; font-weight: bold; margin-bottom: 4px; }
+.campo input, .campo textarea, .campo select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--roxo);
+    border-radius: 8px;
+    background: var(--fundo);
+    color: var(--texto);
+    font-size: 1rem;
+}
+.erro { color: var(--amarelo); margin: 4px 0 0; font-size: 0.9rem; }

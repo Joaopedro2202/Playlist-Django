@@ -1,0 +1,17 @@
+{% extends 'musicas/base.html' %}
+
+{% block conteudo %}
+    <h2>Minha playlist</h2>
+
+    <p class="entradas">
+        Você já abriu a playlist {{ entradas }} vez{{ entradas|pluralize:'es' }}! 🎟️
+    </p>
+
+    <div class="grade">
+        {% for musica in musicas %}
+            {% include 'musicas/_card.html' with musica=musica %}
+        {% empty %}
+            <p>Nenhuma música por aqui ainda. Que tal <a href="{% url 'cadastrar' %}">adicionar a primeira</a>?</p>
+        {% endfor %}
+    </div>
+{% endblock %}

@@ -1,0 +1,16 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Banco de dados local (cada pessoa cria o seu com "migrate")
+db.sqlite3
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

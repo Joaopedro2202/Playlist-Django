@@ -1,0 +1,30 @@
+{% extends 'musicas/base.html' %}
+
+{% block titulo %}{{ musica.nome }}{% endblock %}
+
+{% block conteudo %}
+    <a href="{% url 'home' %}">← Voltar para a playlist</a>
+
+    <div class="detalhe">
+        <h2>{{ musica.nome }}</h2>
+        <p class="artista">{{ musica.artista }}</p>
+        <p>{{ musica.get_estilo_display }} · {{ musica.duracao }} minuto{{ musica.duracao|pluralize }}</p>
+        <p>▶️ {{ musica.reproducoes }} reprodu{{ musica.reproducoes|pluralize:"ção,ções" }}</p>
+
+        <p class="sobre">{{ musica.descricao|default:'Esta música ainda não tem descrição.' }}</p>
+
+        <!-- Evento no SERVIDOR: conta uma reprodução no banco de dados (POST) -->
+        <form method="post" action="{% url 'tocar' musica.id %}">
+            {% csrf_token %}
+            <button type="submit" class="botao">🔁 Contar uma reprodução</button>
+        </form>
+
+        <!-- Evento no NAVEGADOR: botão play/pause que troca o ícone (JavaScript) -->
+        <div class="player">
+            <h3>🎧 Tocador</h3>
+            <button id="botao-play" class="botao play" aria-label="Tocar" data-duracao="{{ musica.duracao }}">▶️</button>
+            <p id="status-player">Parado</p>
+            <p>Tempo ouvindo: <strong id="tempo">0</strong> s</p>
+        </div>
+    </div>
+{% endblock %}

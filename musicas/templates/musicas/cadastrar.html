@@ -1,0 +1,22 @@
+{% extends 'musicas/base.html' %}
+
+{% block titulo %}Adicionar música{% endblock %}
+
+{% block conteudo %}
+    <h2>Adicionar uma música à playlist 🎵</h2>
+    <form method="post" class="formulario" novalidate>
+        {% csrf_token %}
+
+        {% for campo in form %}
+            <div class="campo">
+                {{ campo.label_tag }}
+                {{ campo }}
+                {% for erro in campo.errors %}
+                    <p class="erro">⚠️ {{ erro }}</p>
+                {% endfor %}
+            </div>
+        {% endfor %}
+
+        <button type="submit" class="botao">Adicionar</button>
+    </form>
+{% endblock %}

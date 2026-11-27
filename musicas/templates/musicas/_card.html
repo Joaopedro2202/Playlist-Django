@@ -1,0 +1,11 @@
+<div class="card">
+    <h3><a href="{% url 'detalhe' musica.id %}">{{ musica.nome }}</a></h3>
+    <p class="artista">{{ musica.artista }}</p>
+    <p>{{ musica.get_estilo_display }} · {{ musica.duracao }} minuto{{ musica.duracao|pluralize }}</p>
+    {% if musica.duracao > 5 %}
+        <span class="selo">⏳ Música longa</span>
+    {% else %}
+        <span class="selo">⚡ Música curta</span>
+    {% endif %}
+    <p>▶️ {{ musica.reproducoes }} reprodu{{ musica.reproducoes|pluralize:"ção,ções" }}</p>
+</div>

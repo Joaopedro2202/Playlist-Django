@@ -1,0 +1,50 @@
+[
+  {
+    "model": "musicas.musica",
+    "pk": 1,
+    "fields": {
+      "nome": "Garota de Ipanema",
+      "artista": "Tom Jobim e Vinicius de Moraes",
+      "estilo": "mpb",
+      "duracao": 3,
+      "descricao": "Clássico da bossa nova, uma das músicas brasileiras mais tocadas no mundo.",
+      "reproducoes": 0
+    }
+  },
+  {
+    "model": "musicas.musica",
+    "pk": 2,
+    "fields": {
+      "nome": "Aquarela",
+      "artista": "Toquinho",
+      "estilo": "mpb",
+      "duracao": 4,
+      "descricao": "Uma música que conta histórias desenhando com lápis de cor.",
+      "reproducoes": 0
+    }
+  },
+  {
+    "model": "musicas.musica",
+    "pk": 3,
+    "fields": {
+      "nome": "Trem das Onze",
+      "artista": "Adoniran Barbosa",
+      "estilo": "samba",
+      "duracao": 3,
+      "descricao": "Samba paulista famoso sobre não perder o último trem para casa.",
+      "reproducoes": 0
+    }
+  },
+  {
+    "model": "musicas.musica",
+    "pk": 4,
+    "fields": {
+      "nome": "Bohemian Rhapsody",
+      "artista": "Queen",
+      "estilo": "rock",
+      "duracao": 6,
+      "descricao": "Rock com partes de ópera, balada e muito solo de guitarra.",
+      "reproducoes": 0
+    }
+  }
+]

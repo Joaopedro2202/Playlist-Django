@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block titulo %}Playlist Django{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'musicas/style.css' %}">
+    <script src="{% static 'musicas/app.js' %}" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <h1>🎵 Playlist Django</h1>
+    </header>
+
+    {% include 'musicas/_menu.html' %}
+
+    <main class="conteudo">
+        {% block conteudo %}{% endblock %}
+    </main>
+</body>
+</html>
