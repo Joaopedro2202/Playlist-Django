@@ -69,8 +69,8 @@
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/Joaopedro2202/playlist-django.git
-cd playlist-django
+git clone https://github.com/Joaopedro2202/Playlist-Django.git
+cd Playlist-Django
 
 # 2. Crie e ative o ambiente virtual
 python -m venv venv
